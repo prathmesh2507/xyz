@@ -1,0 +1,282 @@
+{
+  "shape": [
+    68,
+    13
+  ],
+  "missing_values": {
+    "Month": 0,
+    "Electricity_Consumption_kWh": 0,
+    "Average_Daily_Consumption_kWh": 0,
+    "Peak_Load_kW": 0,
+    "Estimated_Electricity_Bill_INR": 0,
+    "Average_Temperature_C": 0,
+    "Average_Humidity_pct": 0,
+    "Rainfall_mm": 0,
+    "Solar_Radiation_kWh_m2_day": 0,
+    "Year": 0,
+    "Month_Number": 0,
+    "Season": 0,
+    "Weather_Data_Status": 0
+  },
+  "exact_duplicate_rows": 0,
+  "missing_required_columns": [],
+  "month_validation": {
+    "valid": true,
+    "invalid_date_count": 0,
+    "duplicate_month_count": 0,
+    "unique_month_count": 68,
+    "record_count": 68,
+    "first_month": "2021-01",
+    "last_month": "2026-08",
+    "expected_month_count": 68
+  },
+  "numeric_validation": {
+    "Electricity_Consumption_kWh": {
+      "missing_count": 0,
+      "negative_count": 0,
+      "minimum": 33287.0,
+      "maximum": 58346.0
+    },
+    "Average_Daily_Consumption_kWh": {
+      "missing_count": 0,
+      "negative_count": 0,
+      "minimum": 1073.8,
+      "maximum": 1882.1
+    },
+    "Peak_Load_kW": {
+      "missing_count": 0,
+      "negative_count": 0,
+      "minimum": 211.6,
+      "maximum": 376.8
+    },
+    "Estimated_Electricity_Bill_INR": {
+      "missing_count": 0,
+      "negative_count": 0,
+      "minimum": 274618.0,
+      "maximum": 481354.0
+    },
+    "Average_Temperature_C": {
+      "missing_count": 0,
+      "negative_count": 0,
+      "minimum": 20.1,
+      "maximum": 36.1
+    },
+    "Average_Humidity_pct": {
+      "missing_count": 0,
+      "negative_count": 0,
+      "minimum": 20.0,
+      "maximum": 81.0
+    },
+    "Rainfall_mm": {
+      "missing_count": 0,
+      "negative_count": 0,
+      "minimum": 7.1,
+      "maximum": 359.6
+    },
+    "Solar_Radiation_kWh_m2_day": {
+      "missing_count": 0,
+      "negative_count": 0,
+      "minimum": 4.19,
+      "maximum": 6.99
+    },
+    "Year": {
+      "missing_count": 0,
+      "negative_count": 0,
+      "minimum": 2021.0,
+      "maximum": 2026.0
+    },
+    "Month_Number": {
+      "missing_count": 0,
+      "negative_count": 0,
+      "minimum": 1.0,
+      "maximum": 12.0
+    }
+  },
+  "season_validation": {
+    "valid": true,
+    "mismatch_count": 0,
+    "supplied_value_counts": {
+      "Monsoon": 23,
+      "Summer": 18,
+      "Winter": 17,
+      "Post-Monsoon": 10
+    }
+  },
+  "derived_field_validation": {
+    "year_mismatch_count": 0,
+    "month_number_mismatch_count": 0,
+    "average_daily_max_absolute_difference": 0.049999999999954525,
+    "average_daily_mismatch_over_1_kwh": 0
+  },
+  "descriptive_statistics": {
+    "Month": {
+      "count": 68,
+      "unique": 68,
+      "top": "2021-01",
+      "freq": 1,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "25%": null,
+      "50%": null,
+      "75%": null,
+      "max": null
+    },
+    "Electricity_Consumption_kWh": {
+      "count": 68.0,
+      "unique": null,
+      "top": null,
+      "freq": null,
+      "mean": 42948.17647058824,
+      "std": 5350.2643621145235,
+      "min": 33287.0,
+      "25%": 39183.0,
+      "50%": 42132.0,
+      "75%": 45792.5,
+      "max": 58346.0
+    },
+    "Average_Daily_Consumption_kWh": {
+      "count": 68.0,
+      "unique": null,
+      "top": null,
+      "freq": null,
+      "mean": 1412.263235294118,
+      "std": 175.78071728287242,
+      "min": 1073.8,
+      "25%": 1287.15,
+      "50%": 1400.3000000000002,
+      "75%": 1509.6499999999999,
+      "max": 1882.1
+    },
+    "Peak_Load_kW": {
+      "count": 68.0,
+      "unique": null,
+      "top": null,
+      "freq": null,
+      "mean": 277.0308823529412,
+      "std": 35.54965523418665,
+      "min": 211.6,
+      "25%": 250.175,
+      "50%": 272.1,
+      "75%": 294.375,
+      "max": 376.8
+    },
+    "Estimated_Electricity_Bill_INR": {
+      "count": 68.0,
+      "unique": null,
+      "top": null,
+      "freq": null,
+      "mean": 354322.51470588235,
+      "std": 44139.628569162895,
+      "min": 274618.0,
+      "25%": 323260.0,
+      "50%": 347589.0,
+      "75%": 377788.25,
+      "max": 481354.0
+    },
+    "Average_Temperature_C": {
+      "count": 68.0,
+      "unique": null,
+      "top": null,
+      "freq": null,
+      "mean": 27.486764705882347,
+      "std": 4.512632498133804,
+      "min": 20.1,
+      "25%": 23.275,
+      "50%": 27.8,
+      "75%": 31.474999999999998,
+      "max": 36.1
+    },
+    "Average_Humidity_pct": {
+      "count": 68.0,
+      "unique": null,
+      "top": null,
+      "freq": null,
+      "mean": 52.220588235294116,
+      "std": 18.613785284941088,
+      "min": 20.0,
+      "25%": 35.5,
+      "50%": 56.0,
+      "75%": 62.75,
+      "max": 81.0
+    },
+    "Rainfall_mm": {
+      "count": 68.0,
+      "unique": null,
+      "top": null,
+      "freq": null,
+      "mean": 89.50294117647059,
+      "std": 107.4498174721691,
+      "min": 7.1,
+      "25%": 14.649999999999999,
+      "50%": 18.75,
+      "75%": 150.0,
+      "max": 359.6
+    },
+    "Solar_Radiation_kWh_m2_day": {
+      "count": 68.0,
+      "unique": null,
+      "top": null,
+      "freq": null,
+      "mean": 5.701470588235295,
+      "std": 0.8113564553446898,
+      "min": 4.19,
+      "25%": 5.1000000000000005,
+      "50%": 5.795,
+      "75%": 6.4575000000000005,
+      "max": 6.99
+    },
+    "Year": {
+      "count": 68.0,
+      "unique": null,
+      "top": null,
+      "freq": null,
+      "mean": 2023.3529411764705,
+      "std": 1.6550664493342941,
+      "min": 2021.0,
+      "25%": 2022.0,
+      "50%": 2023.0,
+      "75%": 2025.0,
+      "max": 2026.0
+    },
+    "Month_Number": {
+      "count": 68.0,
+      "unique": null,
+      "top": null,
+      "freq": null,
+      "mean": 6.264705882352941,
+      "std": 3.4234382954786784,
+      "min": 1.0,
+      "25%": 3.0,
+      "50%": 6.0,
+      "75%": 9.0,
+      "max": 12.0
+    },
+    "Season": {
+      "count": 68,
+      "unique": 4,
+      "top": "Monsoon",
+      "freq": 23,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "25%": null,
+      "50%": null,
+      "75%": null,
+      "max": null
+    },
+    "Weather_Data_Status": {
+      "count": 68,
+      "unique": 1,
+      "top": "Source not documented — verify",
+      "freq": 68,
+      "mean": null,
+      "std": null,
+      "min": null,
+      "25%": null,
+      "50%": null,
+      "75%": null,
+      "max": null
+    }
+  }
+}

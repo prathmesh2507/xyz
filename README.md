@@ -1269,8 +1269,8 @@ Use this checklist to track progress.
 
   Phase   Work                              Status
   ------- --------------------------------- -------------
-  0       Project setup and planning        Not Started
-  1       Dataset understanding             Not Started
+  0       Project setup and planning        Complete
+  1       Dataset understanding             Complete
   2       Data cleaning and preprocessing   Not Started
   3       Exploratory data analysis         Not Started
   4       Demand prediction ML              Not Started
