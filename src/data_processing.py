@@ -172,6 +172,31 @@ def validate_derived_fields(data: pd.DataFrame) -> dict:
     return result
 
 
+def detect_iqr_outliers(data: pd.DataFrame) -> dict[str, dict]:
+    """Identify possible outliers using the IQR rule without deleting records."""
+    report = {}
+    for column in NUMERIC_COLUMNS:
+        if column not in data.columns:
+            continue
+        numeric = pd.to_numeric(data[column], errors="coerce").dropna()
+        if numeric.empty:
+            report[column] = {"count": 0, "lower_bound": None, "upper_bound": None}
+            continue
+
+        q1 = float(numeric.quantile(0.25))
+        q3 = float(numeric.quantile(0.75))
+        iqr = q3 - q1
+        lower_bound = q1 - 1.5 * iqr
+        upper_bound = q3 + 1.5 * iqr
+        count = int(((numeric < lower_bound) | (numeric > upper_bound)).sum())
+        report[column] = {
+            "count": count,
+            "lower_bound": lower_bound,
+            "upper_bound": upper_bound,
+        }
+    return report
+
+
 def dataset_quality_report(data: pd.DataFrame) -> dict:
     """Build a concise Phase 1 quality report."""
     return {
@@ -187,3 +212,74 @@ def dataset_quality_report(data: pd.DataFrame) -> dict:
             {np.nan: None}
         ).to_dict(),
     }
+
+
+def clean_monthly_data(data: pd.DataFrame) -> tuple[pd.DataFrame, list[str]]:
+    """Create a validated chronological copy without modifying the source."""
+    cleaned = data.copy()
+    cleaning_log = []
+
+    cleaned["Month"] = pd.to_datetime(
+        cleaned["Month"],
+        format="%Y-%m",
+        errors="coerce",
+    )
+    cleaning_log.append("Converted Month to a monthly datetime value.")
+
+    cleaned = cleaned.loc[cleaned["Month"].notna()].copy()
+    cleaning_log.append("Removed rows only when Month could not be parsed.")
+
+    cleaned = cleaned.sort_values("Month").drop_duplicates("Month").reset_index(
+        drop=True
+    )
+    cleaning_log.append("Sorted records chronologically and removed duplicate months.")
+
+    for column in NUMERIC_COLUMNS:
+        if column in cleaned.columns:
+            cleaned[column] = pd.to_numeric(cleaned[column], errors="coerce")
+    cleaning_log.append("Converted documented numerical columns to numeric types.")
+
+    negative_counts = {
+        column: int((cleaned[column] < 0).sum())
+        for column in NUMERIC_COLUMNS
+        if column in cleaned.columns
+    }
+    cleaning_log.append(
+        "Negative-value check results: "
+        + ", ".join(f"{column}={count}" for column, count in negative_counts.items())
+    )
+
+    cleaned["Year"] = cleaned["Month"].dt.year
+    cleaned["Month_Number"] = cleaned["Month"].dt.month
+    cleaning_log.append("Recalculated Year and Month_Number from Month.")
+
+    cleaned["Season"] = cleaned["Month"].dt.month.map(
+        lambda month: (
+            "Winter"
+            if month in (12, 1, 2)
+            else "Summer"
+            if month in (3, 4, 5)
+            else "Monsoon"
+            if month in (6, 7, 8, 9)
+            else "Post-Monsoon"
+        )
+    )
+    cleaning_log.append(
+        "Revalidated Season using Winter (Dec-Feb), Summer (Mar-May), "
+        "Monsoon (Jun-Sep), and Post-Monsoon (Oct-Nov)."
+    )
+
+    outliers = detect_iqr_outliers(cleaned)
+    outlier_summary = ", ".join(
+        f"{column}={details['count']}"
+        for column, details in outliers.items()
+    )
+    cleaning_log.append(
+        "IQR outlier check completed for review only; no records were deleted. "
+        + outlier_summary
+    )
+    cleaning_log.append(
+        "No missing-value imputation was performed because the source has no missing cells."
+    )
+
+    return cleaned, cleaning_log

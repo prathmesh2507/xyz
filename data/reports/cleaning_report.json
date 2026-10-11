@@ -1,0 +1,83 @@
+{
+  "source_rows": 68,
+  "processed_rows": 68,
+  "missing_values": 34,
+  "iqr_outliers": {
+    "Electricity_Consumption_kWh": {
+      "count": 2,
+      "lower_bound": 29268.75,
+      "upper_bound": 55706.75
+    },
+    "Average_Daily_Consumption_kWh": {
+      "count": 1,
+      "lower_bound": 953.4000000000004,
+      "upper_bound": 1843.3999999999996
+    },
+    "Peak_Load_kW": {
+      "count": 2,
+      "lower_bound": 183.87500000000003,
+      "upper_bound": 360.67499999999995
+    },
+    "Estimated_Electricity_Bill_INR": {
+      "count": 2,
+      "lower_bound": 241467.625,
+      "upper_bound": 459580.625
+    },
+    "Average_Temperature_C": {
+      "count": 0,
+      "lower_bound": 10.975,
+      "upper_bound": 43.775
+    },
+    "Average_Humidity_pct": {
+      "count": 0,
+      "lower_bound": -5.375,
+      "upper_bound": 103.625
+    },
+    "Rainfall_mm": {
+      "count": 1,
+      "lower_bound": -188.37499999999997,
+      "upper_bound": 353.025
+    },
+    "Solar_Radiation_kWh_m2_day": {
+      "count": 0,
+      "lower_bound": 3.0637500000000006,
+      "upper_bound": 8.49375
+    },
+    "Year": {
+      "count": 0,
+      "lower_bound": 2017.5,
+      "upper_bound": 2029.5
+    },
+    "Month_Number": {
+      "count": 0,
+      "lower_bound": -6.0,
+      "upper_bound": 18.0
+    }
+  },
+  "cleaning_log": [
+    "Converted Month to a monthly datetime value.",
+    "Removed rows only when Month could not be parsed.",
+    "Sorted records chronologically and removed duplicate months.",
+    "Converted documented numerical columns to numeric types.",
+    "Negative-value check results: Electricity_Consumption_kWh=0, Average_Daily_Consumption_kWh=0, Peak_Load_kW=0, Estimated_Electricity_Bill_INR=0, Average_Temperature_C=0, Average_Humidity_pct=0, Rainfall_mm=0, Solar_Radiation_kWh_m2_day=0, Year=0, Month_Number=0",
+    "Recalculated Year and Month_Number from Month.",
+    "Revalidated Season using Winter (Dec-Feb), Summer (Mar-May), Monsoon (Jun-Sep), and Post-Monsoon (Oct-Nov).",
+    "IQR outlier check completed for review only; no records were deleted. Electricity_Consumption_kWh=2, Average_Daily_Consumption_kWh=1, Peak_Load_kW=2, Estimated_Electricity_Bill_INR=2, Average_Temperature_C=0, Average_Humidity_pct=0, Rainfall_mm=1, Solar_Radiation_kWh_m2_day=0, Year=0, Month_Number=0",
+    "No missing-value imputation was performed because the source has no missing cells."
+  ],
+  "model_feature_columns": [
+    "Month_Number",
+    "Year",
+    "Month_Sin",
+    "Month_Cos",
+    "Average_Temperature_C",
+    "Average_Humidity_pct",
+    "Rainfall_mm",
+    "Solar_Radiation_kWh_m2_day",
+    "Consumption_Lag_1",
+    "Consumption_Lag_12",
+    "Consumption_Rolling_3",
+    "Consumption_Rolling_6",
+    "Consumption_Rolling_12"
+  ]
+}

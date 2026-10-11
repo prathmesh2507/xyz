@@ -1271,7 +1271,7 @@ Use this checklist to track progress.
   ------- --------------------------------- -------------
   0       Project setup and planning        Complete
   1       Dataset understanding             Complete
-  2       Data cleaning and preprocessing   Not Started
+  2       Data cleaning and preprocessing   Complete
   3       Exploratory data analysis         Not Started
   4       Demand prediction ML              Not Started
   5       Solar estimation                  Not Started
