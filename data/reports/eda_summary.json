@@ -1,0 +1,145 @@
+{
+  "consumption_summary": {
+    "average_kwh": 42948.17647058824,
+    "maximum_kwh": 58346.0,
+    "maximum_month": "2026-05-01 00:00:00",
+    "minimum_kwh": 33287.0,
+    "minimum_month": "2021-12-01 00:00:00",
+    "average_daily_kwh": 1412.263235294118
+  },
+  "seasonal_summary": [
+    {
+      "Season": "Summer",
+      "Average_Consumption_kWh": 49217.666666666664,
+      "Average_Peak_Load_kW": 318.0833333333333,
+      "Record_Count": 18
+    },
+    {
+      "Season": "Monsoon",
+      "Average_Consumption_kWh": 43511.65217391304,
+      "Average_Peak_Load_kW": 280.8695652173913,
+      "Record_Count": 23
+    },
+    {
+      "Season": "Post-Monsoon",
+      "Average_Consumption_kWh": 38771.1,
+      "Average_Peak_Load_kW": 249.74,
+      "Record_Count": 10
+    },
+    {
+      "Season": "Winter",
+      "Average_Consumption_kWh": 38004.64705882353,
+      "Average_Peak_Load_kW": 244.4235294117647,
+      "Record_Count": 17
+    }
+  ],
+  "yearly_summary": [
+    {
+      "Year": 2021,
+      "Total_Consumption_kWh": 489317,
+      "Average_Consumption_kWh": 40776.416666666664,
+      "Maximum_Peak_Load_kW": 324.1,
+      "Month_Count": 12
+    },
+    {
+      "Year": 2022,
+      "Total_Consumption_kWh": 498876,
+      "Average_Consumption_kWh": 41573.0,
+      "Maximum_Peak_Load_kW": 340.4,
+      "Month_Count": 12
+    },
+    {
+      "Year": 2023,
+      "Total_Consumption_kWh": 511947,
+      "Average_Consumption_kWh": 42662.25,
+      "Maximum_Peak_Load_kW": 356.4,
+      "Month_Count": 12
+    },
+    {
+      "Year": 2024,
+      "Total_Consumption_kWh": 499919,
+      "Average_Consumption_kWh": 41659.916666666664,
+      "Maximum_Peak_Load_kW": 322.5,
+      "Month_Count": 12
+    },
+    {
+      "Year": 2025,
+      "Total_Consumption_kWh": 533517,
+      "Average_Consumption_kWh": 44459.75,
+      "Maximum_Peak_Load_kW": 362.7,
+      "Month_Count": 12
+    },
+    {
+      "Year": 2026,
+      "Total_Consumption_kWh": 386900,
+      "Average_Consumption_kWh": 48362.5,
+      "Maximum_Peak_Load_kW": 376.8,
+      "Month_Count": 8
+    }
+  ],
+  "correlation_matrix": {
+    "Electricity_Consumption_kWh": {
+      "Electricity_Consumption_kWh": 1.0,
+      "Peak_Load_kW": 0.9939060351051778,
+      "Average_Temperature_C": 0.8803995199570854,
+      "Average_Humidity_pct": -0.4764303849068835,
+      "Rainfall_mm": 0.019868312638179838,
+      "Solar_Radiation_kWh_m2_day": 0.3517830454591871,
+      "Estimated_Electricity_Bill_INR": 0.9999999999719208
+    },
+    "Peak_Load_kW": {
+      "Electricity_Consumption_kWh": 0.9939060351051778,
+      "Peak_Load_kW": 1.0,
+      "Average_Temperature_C": 0.8672906017525905,
+      "Average_Humidity_pct": -0.46078828700684266,
+      "Rainfall_mm": 0.02581039628137816,
+      "Solar_Radiation_kWh_m2_day": 0.33961826708969645,
+      "Estimated_Electricity_Bill_INR": 0.9939060649902435
+    },
+    "Average_Temperature_C": {
+      "Electricity_Consumption_kWh": 0.8803995199570854,
+      "Peak_Load_kW": 0.8672906017525905,
+      "Average_Temperature_C": 1.0,
+      "Average_Humidity_pct": -0.3629122644397444,
+      "Rainfall_mm": 0.14670678718840482,
+      "Solar_Radiation_kWh_m2_day": 0.24597511323744736,
+      "Estimated_Electricity_Bill_INR": 0.8804001423361775
+    },
+    "Average_Humidity_pct": {
+      "Electricity_Consumption_kWh": -0.4764303849068835,
+      "Peak_Load_kW": -0.46078828700684266,
+      "Average_Temperature_C": -0.3629122644397444,
+      "Average_Humidity_pct": 1.0,
+      "Rainfall_mm": 0.7858920696610093,
+      "Solar_Radiation_kWh_m2_day": -0.9463466884950309,
+      "Estimated_Electricity_Bill_INR": -0.4764313345872035
+    },
+    "Rainfall_mm": {
+      "Electricity_Consumption_kWh": 0.019868312638179838,
+      "Peak_Load_kW": 0.02581039628137816,
+      "Average_Temperature_C": 0.14670678718840482,
+      "Average_Humidity_pct": 0.7858920696610093,
+      "Rainfall_mm": 1.0,
+      "Solar_Radiation_kWh_m2_day": -0.8488150155357245,
+      "Estimated_Electricity_Bill_INR": 0.019867103532743065
+    },
+    "Solar_Radiation_kWh_m2_day": {
+      "Electricity_Consumption_kWh": 0.3517830454591871,
+      "Peak_Load_kW": 0.33961826708969645,
+      "Average_Temperature_C": 0.24597511323744736,
+      "Average_Humidity_pct": -0.9463466884950309,
+      "Rainfall_mm": -0.8488150155357245,
+      "Solar_Radiation_kWh_m2_day": 1.0,
+      "Estimated_Electricity_Bill_INR": 0.3517839452518989
+    },
+    "Estimated_Electricity_Bill_INR": {
+      "Electricity_Consumption_kWh": 0.9999999999719208,
+      "Peak_Load_kW": 0.9939060649902435,
+      "Average_Temperature_C": 0.8804001423361775,
+      "Average_Humidity_pct": -0.4764313345872035,
+      "Rainfall_mm": 0.019867103532743065,
+      "Solar_Radiation_kWh_m2_day": 0.3517839452518989,
+      "Estimated_Electricity_Bill_INR": 1.0
+    }
+  }
+}
