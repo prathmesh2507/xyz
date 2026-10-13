@@ -1,0 +1,152 @@
+{
+  "selected_model": "Gradient Boosting",
+  "model_path": "C:\\Users\\Asus\\Desktop\\xyz\\models\\demand_model.pkl",
+  "holdout_start": "2025-09-01 00:00:00",
+  "holdout_end": "2026-08-01 00:00:00",
+  "holdout_month_count": 12,
+  "cross_validation": {
+    "Seasonal Naive": {
+      "mean_MAE_kWh": 1656.0625,
+      "mean_RMSE_kWh": 1964.3962882222504,
+      "mean_R2": 0.7760944868878099,
+      "mean_MAPE_percent": 3.693944765075103,
+      "fold_metrics": [
+        {
+          "MAE_kWh": 1148.625,
+          "RMSE_kWh": 1336.9195469436447,
+          "R2": 0.9141564261243844,
+          "MAPE_percent": 2.538546705858799
+        },
+        {
+          "MAE_kWh": 1208.125,
+          "RMSE_kWh": 1441.442896891861,
+          "R2": 0.8905718191987122,
+          "MAPE_percent": 2.962994567850944
+        },
+        {
+          "MAE_kWh": 1160.375,
+          "RMSE_kWh": 1600.8351336099543,
+          "R2": 0.8500905560052291,
+          "MAPE_percent": 2.6108696293509266
+        },
+        {
+          "MAE_kWh": 3107.125,
+          "RMSE_kWh": 3478.3875754435417,
+          "R2": 0.44955914622291404,
+          "MAPE_percent": 6.663368157239742
+        }
+      ]
+    },
+    "Linear Regression": {
+      "mean_MAE_kWh": 5929.395300385091,
+      "mean_RMSE_kWh": 6278.5301585594125,
+      "mean_R2": -2.3373867025943342,
+      "mean_MAPE_percent": 13.458563837202435,
+      "fold_metrics": [
+        {
+          "MAE_kWh": 15592.378434526607,
+          "RMSE_kWh": 15639.315332330754,
+          "R2": -10.74715546903501,
+          "MAPE_percent": 35.201202665816865
+        },
+        {
+          "MAE_kWh": 3246.0467494701143,
+          "RMSE_kWh": 3946.0795573369587,
+          "R2": 0.17990159305924003,
+          "MAPE_percent": 7.737349284714355
+        },
+        {
+          "MAE_kWh": 2188.7864394349745,
+          "RMSE_kWh": 2439.949036319083,
+          "R2": 0.6517450569261639,
+          "MAPE_percent": 5.123842869911116
+        },
+        {
+          "MAE_kWh": 2690.36957810867,
+          "RMSE_kWh": 3088.776708250853,
+          "R2": 0.5659620086722683,
+          "MAPE_percent": 5.7718605283674025
+        }
+      ]
+    },
+    "Random Forest": {
+      "mean_MAE_kWh": 1806.7070407986125,
+      "mean_RMSE_kWh": 2221.2365282883143,
+      "mean_R2": 0.7388824008349569,
+      "mean_MAPE_percent": 4.063528422871958,
+      "fold_metrics": [
+        {
+          "MAE_kWh": 1985.7010133928543,
+          "RMSE_kWh": 2807.6554261115316,
+          "R2": 0.6213962960963492,
+          "MAPE_percent": 4.149543599846233
+        },
+        {
+          "MAE_kWh": 1608.5427726521157,
+          "RMSE_kWh": 1894.3059403740147,
+          "R2": 0.8110118660352089,
+          "MAPE_percent": 4.0750086561004775
+        },
+        {
+          "MAE_kWh": 1054.9797099867756,
+          "RMSE_kWh": 1301.00221515393,
+          "R2": 0.9009870839971609,
+          "MAPE_percent": 2.502208249617252
+        },
+        {
+          "MAE_kWh": 2577.6046671627046,
+          "RMSE_kWh": 2881.982531513782,
+          "R2": 0.6221343572111085,
+          "MAPE_percent": 5.527353185923869
+        }
+      ]
+    },
+    "Gradient Boosting": {
+      "mean_MAE_kWh": 1723.6014079727493,
+      "mean_RMSE_kWh": 2011.472260355336,
+      "mean_R2": 0.7826757025057844,
+      "mean_MAPE_percent": 3.895282276146346,
+      "fold_metrics": [
+        {
+          "MAE_kWh": 1063.8837084196157,
+          "RMSE_kWh": 1295.2332955958523,
+          "R2": 0.9194263117628363,
+          "MAPE_percent": 2.330281748578459
+        },
+        {
+          "MAE_kWh": 1742.3848854186044,
+          "RMSE_kWh": 2135.662652883236,
+          "R2": 0.7597852889290866,
+          "MAPE_percent": 4.268434237652441
+        },
+        {
+          "MAE_kWh": 1457.265898484443,
+          "RMSE_kWh": 1836.5571051517275,
+          "R2": 0.8026920191317569,
+          "MAPE_percent": 3.329969357092462
+        },
+        {
+          "MAE_kWh": 2630.871139568334,
+          "RMSE_kWh": 2778.4359877905276,
+          "R2": 0.6487991901994581,
+          "MAPE_percent": 5.652443761262022
+        }
+      ]
+    }
+  },
+  "holdout_metrics": {
+    "MAE_kWh": 942.0719756950912,
+    "RMSE_kWh": 1259.7158342086145,
+    "R2": 0.955003557113854,
+    "MAPE_percent": 1.9712591636556043
+  },
+  "baseline_holdout_metrics": {
+    "MAE_kWh": 2099.1666666666665,
+    "RMSE_kWh": 2338.350522626295,
+    "R2": 0.8449569752675028,
+    "MAPE_percent": 4.503340204106854
+  },
+  "holdout_residual_std_kWh": 1274.1039375845653,
+  "forecast_horizon_months": 12,
+  "forecast_method": "Recursive future-safe lag and calendar features; no future actual consumption or weather used"
+}

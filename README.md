@@ -1273,7 +1273,7 @@ Use this checklist to track progress.
   1       Dataset understanding             Complete
   2       Data cleaning and preprocessing   Complete
   3       Exploratory data analysis         Complete
-  4       Demand prediction ML              Not Started
+  4       Demand prediction ML              Complete
   5       Solar estimation                  Not Started
   6       Anomaly detection                 Not Started
   7       Smart energy scheduling           Not Started
