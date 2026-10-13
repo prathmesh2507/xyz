@@ -1,0 +1,11 @@
+{
+  "formula": "Solar Radiation kWh/m2/day x days in month x PV kWp x performance ratio",
+  "pv_capacity_kwp": 100.0,
+  "performance_ratio": 0.8,
+  "historical_total_demand_kWh": 2920476.0,
+  "historical_estimated_solar_kWh": 943139.1999999998,
+  "future_total_predicted_demand_kWh": 565846.693656697,
+  "future_estimated_solar_kWh": 168037.60000000003,
+  "future_radiation_method": "Repeated last 12 historical radiation values as an explicit assumption",
+  "status": "all solar values are estimates"
+}
