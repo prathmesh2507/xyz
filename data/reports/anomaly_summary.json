@@ -1,0 +1,16 @@
+{
+  "iqr_baseline": {
+    "expected_consumption": 42132.0,
+    "lower_bound": 29268.75,
+    "upper_bound": 55706.75,
+    "method": "IQR using the complete historical consumption distribution"
+  },
+  "severity_counts": {
+    "Normal": 50,
+    "Low": 13,
+    "Medium": 4,
+    "High": 1
+  },
+  "alert_count": 18,
+  "interpretation": "An anomaly does not prove equipment failure, theft, or waste"
+}
