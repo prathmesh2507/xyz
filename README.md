@@ -1276,7 +1276,7 @@ Use this checklist to track progress.
   4       Demand prediction ML              Complete
   5       Solar estimation                  Complete
   6       Anomaly detection                 Complete
-  7       Smart energy scheduling           Not Started
+  7       Smart energy scheduling           Complete
   8       Cost and carbon analysis          Not Started
   9       What-if simulator                 Not Started
   10      SHAP explainability               Not Started

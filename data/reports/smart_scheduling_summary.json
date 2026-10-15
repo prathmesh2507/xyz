@@ -1,0 +1,12 @@
+{
+  "battery_capacity_kwh": 200.0,
+  "battery_efficiency": 0.9,
+  "initial_battery_kwh": 0.0,
+  "total_predicted_demand_kWh": 565846.693656697,
+  "total_direct_solar_kWh": 168037.6,
+  "total_battery_delivered_kWh": 0.0,
+  "total_grid_required_kWh": 397809.093656697,
+  "maximum_battery_soc_kWh": 0.0,
+  "balance_error_kWh": 7.275957614183426e-12,
+  "scope": "monthly planning estimates, not real-time control"
+}
