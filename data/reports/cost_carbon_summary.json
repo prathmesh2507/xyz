@@ -1,0 +1,12 @@
+{
+  "tariff_inr_per_kwh": 8.0,
+  "emission_factor_kgco2e_per_kwh": 0.82,
+  "fixed_charges_included": false,
+  "baseline_cost_inr": 4526773.549253576,
+  "estimated_grid_cost_inr": 3182472.749253576,
+  "potential_cost_savings_inr": 1344300.7999999998,
+  "baseline_emissions_kgco2e": 463994.28879849165,
+  "estimated_emissions_kgco2e": 326203.4567984915,
+  "potential_emission_reduction_kgco2e": 137790.83200000002,
+  "grid_dependency_pct": 70.30333447491176
+}
