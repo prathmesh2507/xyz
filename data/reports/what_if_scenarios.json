@@ -1,0 +1,185 @@
+{
+  "baseline": {
+    "demand_kWh": 565846.693656697,
+    "solar_kWh": 168037.60000000003,
+    "battery_delivered_kWh": 0.0,
+    "grid_kWh": 397809.093656697,
+    "cost_INR": 3182472.749253576,
+    "cost_savings_INR": 1344300.7999999998,
+    "emissions_kgCO2e": 326203.4567984915,
+    "emission_reduction_kgCO2e": 137790.83200000002,
+    "grid_dependency_pct": 70.30333447491176
+  },
+  "scenarios": {
+    "+20% PV capacity": {
+      "totals": {
+        "demand_kWh": 565846.693656697,
+        "solar_kWh": 201645.12,
+        "battery_delivered_kWh": 0.0,
+        "grid_kWh": 364201.57365669706,
+        "cost_INR": 2913612.5892535765,
+        "cost_savings_INR": 1613160.96,
+        "emissions_kgCO2e": 298645.29039849155,
+        "emission_reduction_kgCO2e": 165348.99840000004,
+        "grid_dependency_pct": 64.36400136989413
+      },
+      "changes": {
+        "demand_kWh": 0.0,
+        "solar_kWh": 33607.51999999996,
+        "battery_delivered_kWh": 0.0,
+        "grid_kWh": -33607.51999999996,
+        "cost_INR": -268860.1599999997,
+        "cost_savings_INR": 268860.16000000015,
+        "emissions_kgCO2e": -27558.16639999993,
+        "emission_reduction_kgCO2e": 27558.166400000016,
+        "grid_dependency_pct": -5.939333105017639
+      },
+      "assumptions": {
+        "demand_adjustment_pct": 0.0,
+        "solar_availability_pct": 0.0,
+        "pv_capacity_kwp": 120,
+        "performance_ratio": 0.8,
+        "battery_capacity_kwh": 200.0,
+        "battery_efficiency": 0.9,
+        "tariff_inr_per_kwh": 8.0,
+        "emission_factor": 0.82
+      }
+    },
+    "+10% demand": {
+      "totals": {
+        "demand_kWh": 622431.3630223668,
+        "solar_kWh": 168037.60000000003,
+        "battery_delivered_kWh": 0.0,
+        "grid_kWh": 454393.76302236674,
+        "cost_INR": 3635150.104178934,
+        "cost_savings_INR": 1344300.7999999998,
+        "emissions_kgCO2e": 372602.88567834074,
+        "emission_reduction_kgCO2e": 137790.832,
+        "grid_dependency_pct": 73.00303134082887
+      },
+      "changes": {
+        "demand_kWh": 56584.66936566972,
+        "solar_kWh": 0.0,
+        "battery_delivered_kWh": 0.0,
+        "grid_kWh": 56584.66936566972,
+        "cost_INR": 452677.35492535774,
+        "cost_savings_INR": 0.0,
+        "emissions_kgCO2e": 46399.42887984926,
+        "emission_reduction_kgCO2e": -2.9103830456733704e-11,
+        "grid_dependency_pct": 2.6996968659171046
+      },
+      "assumptions": {
+        "demand_adjustment_pct": 10,
+        "solar_availability_pct": 0.0,
+        "pv_capacity_kwp": 100.0,
+        "performance_ratio": 0.8,
+        "battery_capacity_kwh": 200.0,
+        "battery_efficiency": 0.9,
+        "tariff_inr_per_kwh": 8.0,
+        "emission_factor": 0.82
+      }
+    },
+    "larger battery": {
+      "totals": {
+        "demand_kWh": 565846.693656697,
+        "solar_kWh": 168037.60000000003,
+        "battery_delivered_kWh": 0.0,
+        "grid_kWh": 397809.093656697,
+        "cost_INR": 3182472.749253576,
+        "cost_savings_INR": 1344300.7999999998,
+        "emissions_kgCO2e": 326203.4567984915,
+        "emission_reduction_kgCO2e": 137790.83200000002,
+        "grid_dependency_pct": 70.30333447491176
+      },
+      "changes": {
+        "demand_kWh": 0.0,
+        "solar_kWh": 0.0,
+        "battery_delivered_kWh": 0.0,
+        "grid_kWh": 0.0,
+        "cost_INR": 0.0,
+        "cost_savings_INR": 0.0,
+        "emissions_kgCO2e": 0.0,
+        "emission_reduction_kgCO2e": 0.0,
+        "grid_dependency_pct": 0.0
+      },
+      "assumptions": {
+        "demand_adjustment_pct": 0.0,
+        "solar_availability_pct": 0.0,
+        "pv_capacity_kwp": 100.0,
+        "performance_ratio": 0.8,
+        "battery_capacity_kwh": 400,
+        "battery_efficiency": 0.9,
+        "tariff_inr_per_kwh": 8.0,
+        "emission_factor": 0.82
+      }
+    },
+    "higher tariff": {
+      "totals": {
+        "demand_kWh": 565846.693656697,
+        "solar_kWh": 168037.60000000003,
+        "battery_delivered_kWh": 0.0,
+        "grid_kWh": 397809.093656697,
+        "cost_INR": 3978090.9365669703,
+        "cost_savings_INR": 1680376.0,
+        "emissions_kgCO2e": 326203.4567984915,
+        "emission_reduction_kgCO2e": 137790.83200000002,
+        "grid_dependency_pct": 70.30333447491176
+      },
+      "changes": {
+        "demand_kWh": 0.0,
+        "solar_kWh": 0.0,
+        "battery_delivered_kWh": 0.0,
+        "grid_kWh": 0.0,
+        "cost_INR": 795618.1873133942,
+        "cost_savings_INR": 336075.2000000002,
+        "emissions_kgCO2e": 0.0,
+        "emission_reduction_kgCO2e": 0.0,
+        "grid_dependency_pct": 0.0
+      },
+      "assumptions": {
+        "demand_adjustment_pct": 0.0,
+        "solar_availability_pct": 0.0,
+        "pv_capacity_kwp": 100.0,
+        "performance_ratio": 0.8,
+        "battery_capacity_kwh": 200.0,
+        "battery_efficiency": 0.9,
+        "tariff_inr_per_kwh": 10,
+        "emission_factor": 0.82
+      }
+    },
+    "-20% solar availability": {
+      "totals": {
+        "demand_kWh": 565846.693656697,
+        "solar_kWh": 134430.08000000002,
+        "battery_delivered_kWh": 0.0,
+        "grid_kWh": 431416.6136566971,
+        "cost_INR": 3451332.909253577,
+        "cost_savings_INR": 1075440.6400000001,
+        "emissions_kgCO2e": 353761.6231984915,
+        "emission_reduction_kgCO2e": 110232.66560000001,
+        "grid_dependency_pct": 76.24266757992942
+      },
+      "changes": {
+        "demand_kWh": 0.0,
+        "solar_kWh": -33607.52000000002,
+        "battery_delivered_kWh": 0.0,
+        "grid_kWh": 33607.52000000008,
+        "cost_INR": 268860.1600000006,
+        "cost_savings_INR": -268860.1599999997,
+        "emissions_kgCO2e": 27558.166400000046,
+        "emission_reduction_kgCO2e": -27558.166400000016,
+        "grid_dependency_pct": 5.939333105017653
+      },
+      "assumptions": {
+        "demand_adjustment_pct": 0.0,
+        "solar_availability_pct": -20,
+        "pv_capacity_kwp": 100.0,
+        "performance_ratio": 0.8,
+        "battery_capacity_kwh": 200.0,
+        "battery_efficiency": 0.9,
+        "tariff_inr_per_kwh": 8.0,
+        "emission_factor": 0.82
+      }
+    }
+  }
+}
