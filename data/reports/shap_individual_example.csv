@@ -1,0 +1,10 @@
+Feature,Input_Value,SHAP_Contribution_kWh,Direction
+Year,2025.0,959.9294025820125,Positive
+Month_Cos,-1.8369701987210297e-16,777.5759285973572,Positive
+Consumption_Lag_12,41982.0,-520.1516092141092,Negative
+Consumption_Rolling_6,48034.0,290.4222227276816,Positive
+Consumption_Rolling_12,43731.333333333336,160.91977857164457,Positive
+Consumption_Lag_1,43575.0,68.47492679621502,Positive
+Consumption_Rolling_3,45334.0,47.07179908760474,Positive
+Month_Number,9.0,-11.286626826820328,Negative
+Month_Sin,-1.0,-4.925150034180163,Negative

@@ -1279,7 +1279,7 @@ Use this checklist to track progress.
   7       Smart energy scheduling           Complete
   8       Cost and carbon analysis          Complete
   9       What-if simulator                 Complete
-  10      SHAP explainability               Not Started
+  10      SHAP explainability               Complete
   11      Streamlit dashboard               Not Started
   12      Testing and finalization          Not Started
 

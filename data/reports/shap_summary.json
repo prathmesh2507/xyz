@@ -1,0 +1,10 @@
+{
+  "selected_model": "Gradient Boosting",
+  "base_value": 42754.386363636404,
+  "feature_count": 9,
+  "top_feature": "Consumption_Lag_12",
+  "top_mean_absolute_shap_kWh": 3192.1382221294407,
+  "individual_prediction_kWh": 44522.41703592373,
+  "plain_language": "The model prediction was approximately 44,522 kWh. The largest upward contribution drivers were: Year, Month_Cos, Consumption_Rolling_6. The largest downward contribution drivers were: Consumption_Lag_12, Month_Number, Month_Sin. These are model associations and contributions, not proof of real-world causation.",
+  "causation_statement": "SHAP values explain model contributions, not real-world causation"
+}
