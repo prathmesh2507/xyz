@@ -1,8 +1,8 @@
-"""Application entry point for the Green Energy Predictor."""
+"""Streamlit application entry point."""
 
 import streamlit as st
 
-from src.data_loader import get_excel_sheet_names, load_monthly_data
+from dashboard.pages.dashboard_pages import render_page
 
 
 st.set_page_config(
@@ -11,16 +11,37 @@ st.set_page_config(
     layout="wide",
 )
 
-st.title("Green Energy Grid Demand Predictor")
-st.info("Phase 0 setup is complete. Dashboard pages will be added in later phases.")
+st.markdown(
+    """
+    <style>
+    [data-testid="stMetric"] {
+        background: #f3faf6;
+        border: 1px solid #dcebe2;
+        border-radius: 10px;
+        padding: 12px;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
+page = st.sidebar.radio(
+    "Navigate",
+    [
+        "Overview Dashboard",
+        "EDA and Analytics",
+        "Demand Prediction",
+        "Solar Analysis",
+        "Anomaly Alerts",
+        "Smart Energy Scheduling",
+        "Cost and Carbon",
+        "What-if Simulator",
+        "Explainable AI",
+        "Data Management",
+    ],
+)
 
 try:
-    sheets = get_excel_sheet_names()
-    data = load_monthly_data()
-    st.success(f"Workbook loaded successfully. Sheets: {', '.join(sheets)}")
-    st.caption(
-        f"{len(data)} monthly records loaded. "
-        "The raw workbook is preserved and has not been modified."
-    )
-except (FileNotFoundError, ValueError) as exc:
-    st.error(str(exc))
+    render_page(page)
+except Exception as exc:
+    st.error(f"The dashboard could not render this page: {exc}")

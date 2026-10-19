@@ -1280,7 +1280,7 @@ Use this checklist to track progress.
   8       Cost and carbon analysis          Complete
   9       What-if simulator                 Complete
   10      SHAP explainability               Complete
-  11      Streamlit dashboard               Not Started
+  11      Streamlit dashboard               Complete
   12      Testing and finalization          Not Started
 
 **Development rule:** Do not move to the next phase until the current
