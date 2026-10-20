@@ -1281,10 +1281,51 @@ Use this checklist to track progress.
   9       What-if simulator                 Complete
   10      SHAP explainability               Complete
   11      Streamlit dashboard               Complete
-  12      Testing and finalization          Not Started
+  12      Testing and finalization          Complete
 
 **Development rule:** Do not move to the next phase until the current
 phase has working code, verified outputs, and documented assumptions.
+
+## Setup and Run Instructions
+
+Open a PowerShell terminal in the project root:
+
+```powershell
+cd C:\Users\Asus\Desktop\xyz
+python -m venv venv
+.\venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+streamlit run app.py
+```
+
+Open `http://localhost:8501` if Streamlit does not open it automatically.
+
+## Test Commands
+
+```powershell
+.\venv\Scripts\python.exe -m pytest tests -v
+.\venv\Scripts\python.exe -m compileall app.py dashboard src -q
+```
+
+The supplied workbook remains in `data/raw/`. Generated processed data,
+reports, forecasts, and model files are separate project artifacts.
+
+## Project Explanation for Viva
+
+The application uses 68 monthly campus records to forecast monthly electricity
+demand. It compares a seasonal-naive baseline with linear, random forest, and
+gradient boosting models using chronological validation. The selected model
+is explained with SHAP.
+
+The solar module estimates generation from radiation, PV capacity, month
+length, and performance ratio. It does not claim to use measured solar
+generation. The scheduling module provides only monthly planning allocations;
+it does not perform hourly dispatch or control physical equipment.
+
+Tariffs and grid emission factors are configurable assumptions. No fixed
+charges or verified official emission factor are included. An anomaly indicates
+deviation from a documented baseline and does not prove failure or theft.
 
 ------------------------------------------------------------------------
 

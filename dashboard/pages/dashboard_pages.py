@@ -1,6 +1,6 @@
 """All Streamlit dashboard page renderers."""
 
-import json
+from io import BytesIO
 
 import pandas as pd
 import plotly.express as px
@@ -413,10 +413,52 @@ def render_data():
     st.title("Data Management")
     uploaded = st.file_uploader("Upload replacement Excel workbook", type=["xlsx"])
     if uploaded is not None:
-        st.info(
-            "Upload validation is available for this interface. "
-            "The supplied production workbook remains unchanged."
-        )
+        try:
+            uploaded_bytes = BytesIO(uploaded.getvalue())
+            upload_sheets = pd.ExcelFile(uploaded_bytes).sheet_names
+            if "Monthly Data" not in upload_sheets:
+                st.error("The uploaded workbook must contain a 'Monthly Data' sheet.")
+            else:
+                uploaded_bytes.seek(0)
+                uploaded_data = pd.read_excel(
+                    uploaded_bytes,
+                    sheet_name="Monthly Data",
+                )
+                missing = [
+                    column
+                    for column in [
+                        "Month",
+                        "Electricity_Consumption_kWh",
+                        "Average_Daily_Consumption_kWh",
+                        "Peak_Load_kW",
+                        "Estimated_Electricity_Bill_INR",
+                        "Average_Temperature_C",
+                        "Average_Humidity_pct",
+                        "Rainfall_mm",
+                        "Solar_Radiation_kWh_m2_day",
+                        "Year",
+                        "Month_Number",
+                        "Season",
+                        "Weather_Data_Status",
+                    ]
+                    if column not in uploaded_data.columns
+                ]
+                if missing:
+                    st.error(
+                        "Uploaded workbook is missing required columns: "
+                        + ", ".join(missing)
+                    )
+                else:
+                    st.success(
+                        f"Upload validation passed: {len(uploaded_data)} records "
+                        "and all 13 required columns."
+                    )
+                    st.caption(
+                        "The upload was read for validation only. "
+                        "The supplied raw workbook was not modified."
+                    )
+        except Exception as exc:
+            st.error(f"The uploaded workbook could not be read: {exc}")
     source, cleaned, log = load_dashboard_data()
     quality = dataset_quality_report(source)
     sheets = get_excel_sheet_names()
