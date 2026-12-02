@@ -1301,13 +1301,6 @@ streamlit run app.py
 
 Open `http://localhost:8501` if Streamlit does not open it automatically.
 
-## Test Commands
-
-```powershell
-.\venv\Scripts\python.exe -m pytest tests -v
-.\venv\Scripts\python.exe -m compileall app.py dashboard src -q
-```
-
 The supplied workbook remains in `data/raw/`. Generated processed data,
 reports, forecasts, and model files are separate project artifacts.
 
